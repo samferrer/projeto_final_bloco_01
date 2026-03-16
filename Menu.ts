@@ -1,8 +1,26 @@
 import readlinesync = require("readline-sync");
+import { Produto } from "./src/model/Produto";
+import { Brinco } from "./src/model/Brinco";
+import { Colar } from "./src/model/Colar";
+import { Pulseira } from "./src/model/Pulseira";
 
 export function main() {
 
     let opcao: number;
+
+    //const produto: Produto = new Produto(1, "Brinco de pérolas", 2, 25, 11);
+    //produto.visualizar();
+
+    const brinco: Brinco = new Brinco(2, "Brinco de pérolas", 2, 25, 11, "cristal")
+    brinco.visualizar();
+
+    const colar: Colar = new Colar(3, "Colar de prata", 3, 37, 9, "curto")
+    colar.visualizar();
+
+    const pulseira: Pulseira = new Pulseira(4, "Pulseira de ouro", 1, 40, 5, "M" )
+    pulseira.visualizar();
+
+
 
     while (true) {
 
@@ -33,30 +51,37 @@ export function main() {
             case 1:
                 console.log("\n\nCadastrar produto\n\n");
 
+                keyPress()
                 break;
             case 2:
                 console.log("\n\nListar todos os Produtos\n\n");
 
+                keyPress()
                 break;
             case 3:
                 console.log("\n\nBuscar produto por código\n\n");
 
+                keyPress()
                 break;
             case 4:
                 console.log("\n\nAtualizar dados do produto\n\n");
 
+                keyPress()
                 break;
             case 5:
                 console.log("\n\nApagar produto\n\n");
 
+                keyPress()
                 break;
             case 6:
                 console.log("\n\nSair do sistema\n\n");
 
+                keyPress()
                 break;
             default:
                 console.log("\nOpção Inválida!\n");
 
+                keyPress()        
                 break;
         }
     }
@@ -72,6 +97,12 @@ export function sobre(): void {
     console.log("github.com/samferrer");
     console.log("*****************************************************");
 }
+
+function keyPress(): void {
+    console.log("\nPressione enter para continuar...");
+    readlinesync.prompt();
+
+}    
 
 main();
 
