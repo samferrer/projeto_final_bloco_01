@@ -9,4 +9,8 @@ export interface ProdutoRepository {
     atualizar(produto: Produto): void;
     deletar(codigo: number): void;
 
+    // MÉTODOS DO PRODUTO
+    //vender(codigo: number, quantidade: number): void;
+    //repor(codigo: number, quantidade: number): void;
+
 }
